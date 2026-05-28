@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.re.practiceexam.PracticeExamApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-28T02:26:47.276Z" hostname="DESKTOP-UQIMPF5" time="0.037">
+  <properties/>
+  <testcase name="applicationClassExists()" classname="com.re.practiceexam.PracticeExamApplicationTests" time="0.021"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
